@@ -1,0 +1,75 @@
+{
+  "id": "/",
+  "name": "Ratel Smith",
+  "short_name": "Ratel Smith",
+  "description": "Jogo de plataforma 3D grátis no navegador: corra pelas ruas grafitadas, quebre caixas, colete moedas e ganhe o diamante de cada fase.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "fullscreen",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "orientation": "portrait",
+  "background_color": "#12131c",
+  "theme_color": "#12131c",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "categories": [
+    "games",
+    "entertainment"
+  ],
+  "launch_handler": {
+    "client_mode": "focus-existing"
+  },
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "/favicons/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicons/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicons/android-chrome-maskable-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/favicons/android-chrome-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/favicons/telas/menu.jpg",
+      "sizes": "780x1400",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "Tela inicial: o beco grafitado e o botão Jogar"
+    },
+    {
+      "src": "/favicons/telas/fase.jpg",
+      "sizes": "780x1400",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "Fase 1: corra pelas ruas e quebre as caixas"
+    },
+    {
+      "src": "/favicons/share.jpg",
+      "sizes": "1200x630",
+      "type": "image/jpeg",
+      "form_factor": "wide",
+      "label": "Ratel Smith, o texugo grafiteiro"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+// Modo foco: ao ativar via botão, todos os elementos ficam atenuados
+// exceto o player e o cabeçalho da aula. Permite que o usuário foque
+// apenas no vídeo durante a aula.
+
+body.modoFoco
+  nav,
+  aside.playlist,
+  .voltar,
+  .descricao,
+  .abas
+    opacity: 0.1
+    transition: opacity 0.3s ease
+
+  nav:hover,
+  aside.playlist:hover,
+  .voltar:hover,
+  .abas:hover
+    opacity: 1

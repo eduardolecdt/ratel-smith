@@ -1,0 +1,11 @@
+[
+ {"id":"fim-arcade","texto":"Short 8-bit chiptune victory jingle, video game level complete fanfare, bright square wave melody resolving triumphantly, E minor to E major, no voice","dur":3.5,"influencia":0.6},
+ {"id":"fim-noodles","texto":"Short Japanese victory jingle, koto and shakuhachi flute triumphant phrase with taiko hit, video game level complete, no voice","dur":3.5,"influencia":0.6},
+ {"id":"fim-garage","texto":"Short funk victory sting, overdriven funk guitar lick and horn section hit with anvil clang, video game level complete, no voice","dur":3.5,"influencia":0.6},
+ {"id":"fim-hotel","texto":"Short jazz big band victory sting, brass section fanfare with cymbal swell, noir jazz style, video game level complete, no voice","dur":3.5,"influencia":0.6},
+ {"id":"fim-bar","texto":"Short Brazilian samba celebration sting, batucada percussion roll and brass fanfare hit, video game level complete, no voice","dur":3.5,"influencia":0.6},
+ {"id":"fim-club","texto":"Short trap victory drop, booming 808 hit with triumphant synth stab and riser, video game boss level complete, no voice","dur":3.5,"influencia":0.6},
+ {"id":"transicao","texto":"Quick hip hop DJ vinyl record scratch transition, two fast scratches, dry, no voice","dur":1.2,"influencia":0.7,"takes":2},
+ {"id":"rebobinar","texto":"Vinyl record rewind spin-back effect, turntable stopping and rewinding quickly, no voice","dur":1.5,"influencia":0.7},
+ {"id":"destrancar","texto":"Neon sign flickering and buzzing on with a short rising synth chord, unlock achievement sound, no voice","dur":1.8,"influencia":0.6}
+]

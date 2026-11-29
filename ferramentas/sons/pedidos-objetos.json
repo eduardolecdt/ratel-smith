@@ -1,0 +1,6 @@
+[
+ {"id":"moeda","texto":"Classic cartoon platformer coin pickup: a bright short golden metallic chime 'ting', two quick rising bell notes, sparkly and satisfying, very short, dry, isolated, no music, no voice","dur":0.5,"influencia":0.75,"takes":3},
+ {"id":"caixa-quebra","texto":"Cartoon platformer wooden crate smashing: a punchy crisp wood crack and splinter burst, small planks clattering, bright and snappy, short, dry, isolated, no music, no voice","dur":0.7,"influencia":0.7,"takes":3},
+ {"id":"moeda-espantada","texto":"A single metal coin struck hard and flung away spinning: sharp metallic clink 'ping' then a quick whooshing spin flying off into the distance with a ringing tail, cartoon, short, dry, isolated, no music","dur":0.8,"influencia":0.7,"takes":2},
+ {"id":"apito","texto":"Police officer blowing a short sharp referee whistle twice, alert, urgent, cartoon, close, dry, isolated, no music, no voice","dur":0.9,"influencia":0.7,"takes":2}
+]

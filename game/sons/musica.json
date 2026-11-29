@@ -1,0 +1,170 @@
+{
+ "menu": {
+  "bpm": 75,
+  "tom": "A minor",
+  "momentos": {
+   "loop": {
+    "arquivo": "menu-loop.mp3",
+    "inicio": 0.25,
+    "duracao": 76.8,
+    "compassos": 24
+   }
+  }
+ },
+ "hub": {
+  "bpm": 88,
+  "tom": "D minor",
+  "momentos": {
+   "loop": {
+    "arquivo": "hub-loop.mp3",
+    "inicio": 0.25,
+    "duracao": 130.90909,
+    "compassos": 48
+   }
+  }
+ },
+ "arcade": {
+  "bpm": 95,
+  "tom": "E minor",
+  "momentos": {
+   "calma": {
+    "arquivo": "arcade-calma.mp3",
+    "inicio": 0.25,
+    "duracao": 60.63156,
+    "compassos": 24
+   },
+   "agitada": {
+    "arquivo": "arcade-agitada.mp3",
+    "inicio": 0.25,
+    "duracao": 60.63159,
+    "compassos": 24
+   },
+   "acelerada": {
+    "arquivo": "arcade-acelerada.mp3",
+    "inicio": 0.25,
+    "duracao": 60.63159,
+    "compassos": 24
+   }
+  }
+ },
+ "noodles": {
+  "bpm": 90,
+  "tom": "B minor",
+  "momentos": {
+   "calma": {
+    "arquivo": "noodles-calma.mp3",
+    "inicio": 0.25,
+    "duracao": 64.0,
+    "compassos": 24
+   },
+   "agitada": {
+    "arquivo": "noodles-agitada.mp3",
+    "inicio": 0.25,
+    "duracao": 64.0,
+    "compassos": 24
+   },
+   "acelerada": {
+    "arquivo": "noodles-acelerada.mp3",
+    "inicio": 0.25,
+    "duracao": 64.0,
+    "compassos": 24
+   }
+  }
+ },
+ "garage": {
+  "bpm": 96,
+  "tom": "G minor",
+  "momentos": {
+   "calma": {
+    "arquivo": "garage-calma.mp3",
+    "inicio": 0.25,
+    "duracao": 60.0,
+    "compassos": 24
+   },
+   "agitada": {
+    "arquivo": "garage-agitada.mp3",
+    "inicio": 0.25,
+    "duracao": 60.0,
+    "compassos": 24
+   },
+   "acelerada": {
+    "arquivo": "garage-acelerada.mp3",
+    "inicio": 0.25,
+    "duracao": 60.0,
+    "compassos": 24
+   }
+  }
+ },
+ "hotel": {
+  "bpm": 84,
+  "tom": "C minor",
+  "momentos": {
+   "calma": {
+    "arquivo": "hotel-calma.mp3",
+    "inicio": 0.25,
+    "duracao": 68.57143,
+    "compassos": 24
+   },
+   "agitada": {
+    "arquivo": "hotel-agitada.mp3",
+    "inicio": 0.25,
+    "duracao": 68.57143,
+    "compassos": 24
+   },
+   "acelerada": {
+    "arquivo": "hotel-acelerada.mp3",
+    "inicio": 0.25,
+    "duracao": 68.57143,
+    "compassos": 24
+   }
+  }
+ },
+ "bar": {
+  "bpm": 100,
+  "tom": "F minor",
+  "momentos": {
+   "calma": {
+    "arquivo": "bar-calma.mp3",
+    "inicio": 0.25,
+    "duracao": 57.6,
+    "compassos": 24
+   },
+   "agitada": {
+    "arquivo": "bar-agitada.mp3",
+    "inicio": 0.25,
+    "duracao": 57.6,
+    "compassos": 24
+   },
+   "acelerada": {
+    "arquivo": "bar-acelerada.mp3",
+    "inicio": 0.25,
+    "duracao": 57.6,
+    "compassos": 24
+   }
+  }
+ },
+ "club": {
+  "bpm": 140,
+  "tom": "A minor",
+  "momentos": {
+   "calma": {
+    "arquivo": "club-calma.mp3",
+    "inicio": 0.25,
+    "duracao": 41.14286,
+    "compassos": 24
+   },
+   "agitada": {
+    "arquivo": "club-agitada.mp3",
+    "inicio": 0.25,
+    "duracao": 41.14286,
+    "compassos": 24
+   },
+   "acelerada": {
+    "arquivo": "club-acelerada.mp3",
+    "inicio": 0.25,
+    "duracao": 41.14286,
+    "compassos": 24
+   }
+  }
+ }
+}

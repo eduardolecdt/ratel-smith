@@ -1,0 +1,35 @@
+{
+  "_leiame": "Coleções do Banco Unic do Ratel Smith. Criar pelo MCP save_collection (ou na aba Dados do editor) depois de ligar o conector. Ambas são PRIVADAS: só o server/api lê e grava.",
+  "colecoes": [
+    {
+      "nome": "jogadores",
+      "rotulo": "Jogadores",
+      "leitura": "privado",
+      "campos": [
+        { "nome": "usuario", "rotulo": "Usuário", "tipo": "texto", "obrigatorio": true, "filtravel": true },
+        { "nome": "email", "rotulo": "E-mail", "tipo": "email", "obrigatorio": true, "filtravel": true },
+        { "nome": "senhaHash", "rotulo": "Senha (hash)", "tipo": "texto" },
+        { "nome": "versaoSessao", "rotulo": "Versão da sessão", "tipo": "numero" },
+        { "nome": "tokenRecuperacaoHash", "rotulo": "Token de recuperação (hash)", "tipo": "texto", "filtravel": true },
+        { "nome": "dataExpiracaoToken", "rotulo": "Validade do token", "tipo": "data" },
+        { "nome": "moedas", "rotulo": "Moedas", "tipo": "numero", "ordenavel": true },
+        { "nome": "diamantes", "rotulo": "Diamantes", "tipo": "numero", "ordenavel": true },
+        { "nome": "fasesConcluidas", "rotulo": "Fases concluídas", "tipo": "numero", "ordenavel": true },
+        { "nome": "progresso", "rotulo": "Progresso (JSON)", "tipo": "area" },
+        { "nome": "ajustes", "rotulo": "Ajustes (JSON)", "tipo": "area" },
+        { "nome": "ativo", "rotulo": "Ativo", "tipo": "booleano" },
+        { "nome": "dataUltimoAcesso", "rotulo": "Último acesso", "tipo": "data", "ordenavel": true }
+      ]
+    },
+    {
+      "nome": "limites",
+      "rotulo": "Limites de tentativas",
+      "leitura": "privado",
+      "campos": [
+        { "nome": "chave", "rotulo": "Chave", "tipo": "texto", "obrigatorio": true, "filtravel": true },
+        { "nome": "contagem", "rotulo": "Contagem", "tipo": "numero" },
+        { "nome": "dataInicio", "rotulo": "Início da janela", "tipo": "data", "ordenavel": true }
+      ]
+    }
+  ]
+}

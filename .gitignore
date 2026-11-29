@@ -1,0 +1,32 @@
+# BUILD
+dist
+.nuxt
+.output
+.idea
+.claude
+
+# MODULES
+node_modules
+
+# LOCK FILES
+package-lock.json
+yarn.lock
+
+# ENV
+.env
+
+# SHORTCUTS
+.DS_Store
+
+# ASSETS PESADOS (moram na CDN da Unic: ferramentas/assets/subir.mjs → game/assets-cdn.json)
+public/modelos/
+public/musica/
+public/sons/
+ferramentas/sons/bruto*/
+
+# BLENDER (saídas dos scripts)
+blender/personagens/
+blender/renders/
+*.blend
+*.blend1
+__pycache__/

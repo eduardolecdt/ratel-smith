@@ -1,0 +1,838 @@
+[
+ {
+  "id": "menu",
+  "bpm": 75,
+  "tom": "A minor",
+  "estilo": [
+   "lo-fi hip hop",
+   "late night rainy city alley",
+   "warm Rhodes electric piano chords",
+   "dusty vinyl crackle",
+   "soft rain ambience",
+   "mellow and nostalgic",
+   "title screen music for a video game",
+   "loopable"
+  ],
+  "evitar": [
+   "fade out",
+   "ending",
+   "energetic",
+   "guitar solo"
+  ],
+  "secoes": [
+   {
+    "nome": "Intro",
+    "compassos": 2,
+    "estilo": [
+     "Rhodes chord alone with rain"
+    ],
+    "descartar": true
+   },
+   {
+    "nome": "Main loop",
+    "compassos": 26,
+    "momento": "loop",
+    "estilo": [
+     "laid back lazy boom bap drums, very soft",
+     "brushed snare and soft kick",
+     "deep warm bass",
+     "Rhodes chords with gentle melody",
+     "subtle muted trumpet phrases"
+    ],
+    "evitar": [
+     "loud drums",
+     "double time"
+    ]
+   },
+   {
+    "nome": "Main loop continues",
+    "compassos": 2,
+    "estilo": [
+     "same groove continues"
+    ],
+    "descartar": true
+   }
+  ]
+ },
+ {
+  "id": "hub",
+  "bpm": 88,
+  "tom": "D minor",
+  "estilo": [
+   "jazzy boom bap hip hop",
+   "chill street courtyard at night",
+   "upright bass groove",
+   "dusty swung drums",
+   "Rhodes and vibraphone",
+   "head-nodding relaxed",
+   "video game hub world music",
+   "loopable"
+  ],
+  "evitar": [
+   "fade out",
+   "ending",
+   "aggressive"
+  ],
+  "secoes": [
+   {
+    "nome": "Intro",
+    "compassos": 2,
+    "estilo": [
+     "drum fill into groove"
+    ],
+    "descartar": true
+   },
+   {
+    "nome": "Theme A",
+    "compassos": 24,
+    "momento": "loop",
+    "estilo": [
+     "main relaxed groove",
+     "upright bass walking line",
+     "Rhodes chords",
+     "soft vibraphone melody"
+    ],
+    "evitar": [
+     "double time"
+    ]
+   },
+   {
+    "nome": "Theme B",
+    "compassos": 24,
+    "momento": "loop",
+    "aderencia": "medium",
+    "estilo": [
+     "same groove with variation",
+     "tenor saxophone melody takes the lead",
+     "light DJ scratches",
+     "congas join the drums"
+    ],
+    "evitar": [
+     "double time",
+     "breakdown",
+     "silence"
+    ]
+   },
+   {
+    "nome": "Theme A return",
+    "compassos": 4,
+    "estilo": [
+     "back to the main relaxed groove of Theme A"
+    ],
+    "descartar": true
+   }
+  ]
+ },
+ {
+  "id": "arcade",
+  "bpm": 95,
+  "tom": "E minor",
+  "estilo": [
+   "chip-hop",
+   "hip hop beat with 8-bit retro arcade chiptune synths",
+   "square wave and pulse wave leads",
+   "neon arcade at night",
+   "video game level soundtrack",
+   "loopable"
+  ],
+  "evitar": [
+   "fade out",
+   "ending",
+   "orchestral",
+   "guitar"
+  ],
+  "secoes": [
+   {
+    "nome": "Intro",
+    "compassos": 2,
+    "estilo": [
+     "chiptune arpeggio alone"
+    ],
+    "descartar": true
+   },
+   {
+    "nome": "Calm",
+    "compassos": 26,
+    "momento": "calma",
+    "estilo": [
+     "calm, relaxed and spacious",
+     "gentle chiptune arpeggios",
+     "soft synth pad",
+     "warm sub bass notes",
+     "very light ticking percussion only"
+    ],
+    "evitar": [
+     "kick",
+     "snare",
+     "energetic",
+     "breakdown",
+     "silence"
+    ]
+   },
+   {
+    "nome": "Build",
+    "compassos": 2,
+    "estilo": [
+     "drum fill build up"
+    ],
+    "descartar": true
+   },
+   {
+    "nome": "Groove",
+    "compassos": 26,
+    "momento": "agitada",
+    "aderencia": "medium",
+    "estilo": [
+     "head-nodding boom bap drum groove at 95 BPM",
+     "punchy kick and crisp snare on 2 and 4",
+     "bouncy bass line",
+     "catchy square wave lead melody",
+     "DJ scratches"
+    ],
+    "evitar": [
+     "ambient",
+     "double time",
+     "breakdown"
+    ]
+   },
+   {
+    "nome": "Lift",
+    "compassos": 2,
+    "estilo": [
+     "snare roll riser"
+    ],
+    "descartar": true
+   },
+   {
+    "nome": "Rush",
+    "compassos": 26,
+    "momento": "acelerada",
+    "aderencia": "medium",
+    "estilo": [
+     "fast and intense",
+     "double-time drum and bass breakbeat at 190 BPM feel",
+     "rapid sixteenth note hi-hats and rolling snares",
+     "aggressive driving bass",
+     "soaring fast chiptune lead",
+     "maximum energy chase music"
+    ],
+    "evitar": [
+     "calm",
+     "sparse",
+     "laid back",
+     "half time",
+     "breakdown"
+    ]
+   },
+   {
+    "nome": "Rush continues",
+    "compassos": 2,
+    "estilo": [
+     "same intense double-time groove continues"
+    ],
+    "evitar": [
+     "calm",
+     "fade out",
+     "ending"
+    ],
+    "descartar": true
+   }
+  ]
+ },
+ {
+  "id": "noodles",
+  "bpm": 90,
+  "tom": "B minor",
+  "estilo": [
+   "Japanese lo-fi hip hop",
+   "city pop influenced",
+   "koto plucks",
+   "shakuhachi bamboo flute",
+   "Rhodes electric piano",
+   "steam and neon noodle shop at night",
+   "video game level soundtrack",
+   "loopable"
+  ],
+  "evitar": [
+   "fade out",
+   "ending",
+   "western country",
+   "guitar solo"
+  ],
+  "secoes": [
+   {
+    "nome": "Intro",
+    "compassos": 2,
+    "estilo": [
+     "koto phrase alone"
+    ],
+    "descartar": true
+   },
+   {
+    "nome": "Calm",
+    "compassos": 26,
+    "momento": "calma",
+    "estilo": [
+     "calm and dreamy",
+     "koto melody over soft pads",
+     "gentle rain",
+     "soft bass",
+     "very light shaker only"
+    ],
+    "evitar": [
+     "kick",
+     "snare",
+     "energetic",
+     "breakdown",
+     "silence"
+    ]
+   },
+   {
+    "nome": "Build",
+    "compassos": 2,
+    "estilo": [
+     "taiko drum fill build up"
+    ],
+    "descartar": true
+   },
+   {
+    "nome": "Groove",
+    "compassos": 26,
+    "momento": "agitada",
+    "aderencia": "medium",
+    "estilo": [
+     "boom bap drums with taiko accents",
+     "funky slap bass",
+     "shakuhachi flute melody",
+     "city pop Rhodes chords",
+     "energetic and bouncy"
+    ],
+    "evitar": [
+     "ambient",
+     "double time",
+     "breakdown"
+    ]
+   },
+   {
+    "nome": "Lift",
+    "compassos": 2,
+    "estilo": [
+     "taiko roll riser"
+    ],
+    "descartar": true
+   },
+   {
+    "nome": "Rush",
+    "compassos": 26,
+    "momento": "acelerada",
+    "aderencia": "medium",
+    "estilo": [
+     "fast and intense",
+     "double-time drum breakbeat with rapid hi-hats",
+     "pounding taiko drums",
+     "fast shamisen and koto riffs",
+     "urgent synth bass",
+     "high energy chase"
+    ],
+    "evitar": [
+     "calm",
+     "sparse",
+     "laid back",
+     "breakdown"
+    ]
+   },
+   {
+    "nome": "Rush continues",
+    "compassos": 2,
+    "estilo": [
+     "same intense groove continues"
+    ],
+    "evitar": [
+     "calm",
+     "fade out",
+     "ending"
+    ],
+    "descartar": true
+   }
+  ]
+ },
+ {
+  "id": "garage",
+  "bpm": 96,
+  "tom": "G minor",
+  "estilo": [
+   "gritty funk hip hop",
+   "mechanic garage workshop",
+   "industrial metallic percussion like wrenches and anvils",
+   "overdriven funk guitar",
+   "dirty bass",
+   "video game level soundtrack",
+   "loopable"
+  ],
+  "evitar": [
+   "fade out",
+   "ending",
+   "orchestral",
+   "heavy metal"
+  ],
+  "secoes": [
+   {
+    "nome": "Intro",
+    "compassos": 2,
+    "estilo": [
+     "metal clank and bass note"
+    ],
+    "descartar": true
+   },
+   {
+    "nome": "Calm",
+    "compassos": 26,
+    "momento": "calma",
+    "estilo": [
+     "calm and moody",
+     "muted funk guitar chops",
+     "deep bass line",
+     "sparse metallic taps and clanks",
+     "no full drum kit"
+    ],
+    "evitar": [
+     "kick",
+     "snare",
+     "energetic",
+     "breakdown",
+     "silence"
+    ]
+   },
+   {
+    "nome": "Build",
+    "compassos": 2,
+    "estilo": [
+     "drum fill build up"
+    ],
+    "descartar": true
+   },
+   {
+    "nome": "Groove",
+    "compassos": 26,
+    "momento": "agitada",
+    "aderencia": "medium",
+    "estilo": [
+     "hard hitting boom bap drums",
+     "anvil hits on the backbeat",
+     "funky overdriven guitar riff",
+     "talk box guitar",
+     "grimy bass"
+    ],
+    "evitar": [
+     "ambient",
+     "double time",
+     "breakdown"
+    ]
+   },
+   {
+    "nome": "Lift",
+    "compassos": 2,
+    "estilo": [
+     "snare roll riser"
+    ],
+    "descartar": true
+   },
+   {
+    "nome": "Rush",
+    "compassos": 26,
+    "momento": "acelerada",
+    "aderencia": "medium",
+    "estilo": [
+     "fast and intense",
+     "double-time funk rock drums",
+     "rapid hi-hats and metallic hits",
+     "screaming wah wah guitar",
+     "driving distorted bass",
+     "high energy chase"
+    ],
+    "evitar": [
+     "calm",
+     "sparse",
+     "laid back",
+     "breakdown"
+    ]
+   },
+   {
+    "nome": "Rush continues",
+    "compassos": 2,
+    "estilo": [
+     "same intense groove continues"
+    ],
+    "evitar": [
+     "calm",
+     "fade out",
+     "ending"
+    ],
+    "descartar": true
+   }
+  ]
+ },
+ {
+  "id": "hotel",
+  "bpm": 84,
+  "tom": "C minor",
+  "estilo": [
+   "noir jazz hip hop",
+   "mysterious spy suspense",
+   "upright double bass",
+   "vibraphone",
+   "muted trumpet and tenor saxophone",
+   "old hotel lobby at midnight",
+   "video game level soundtrack",
+   "loopable"
+  ],
+  "evitar": [
+   "fade out",
+   "ending",
+   "happy",
+   "pop"
+  ],
+  "secoes": [
+   {
+    "nome": "Intro",
+    "compassos": 2,
+    "estilo": [
+     "double bass pickup"
+    ],
+    "descartar": true
+   },
+   {
+    "nome": "Calm",
+    "compassos": 26,
+    "momento": "calma",
+    "estilo": [
+     "calm and suspenseful",
+     "sneaky pizzicato double bass",
+     "soft vibraphone notes",
+     "brushes on cymbal only"
+    ],
+    "evitar": [
+     "kick",
+     "snare",
+     "energetic",
+     "breakdown",
+     "silence"
+    ]
+   },
+   {
+    "nome": "Build",
+    "compassos": 2,
+    "estilo": [
+     "brush drum fill build up"
+    ],
+    "descartar": true
+   },
+   {
+    "nome": "Groove",
+    "compassos": 26,
+    "momento": "agitada",
+    "aderencia": "medium",
+    "estilo": [
+     "dusty swung boom bap drums",
+     "walking double bass",
+     "smoky saxophone melody",
+     "piano stabs",
+     "tension"
+    ],
+    "evitar": [
+     "ambient",
+     "double time",
+     "breakdown"
+    ]
+   },
+   {
+    "nome": "Lift",
+    "compassos": 2,
+    "estilo": [
+     "cymbal swell riser"
+    ],
+    "descartar": true
+   },
+   {
+    "nome": "Rush",
+    "compassos": 26,
+    "momento": "acelerada",
+    "aderencia": "medium",
+    "estilo": [
+     "fast and intense",
+     "double-time swing jazz drums with fast ride cymbal",
+     "big band brass hits",
+     "frantic saxophone runs",
+     "fast walking bass",
+     "high energy chase like a spy escape"
+    ],
+    "evitar": [
+     "calm",
+     "sparse",
+     "laid back",
+     "breakdown"
+    ]
+   },
+   {
+    "nome": "Rush continues",
+    "compassos": 2,
+    "estilo": [
+     "same intense groove continues"
+    ],
+    "evitar": [
+     "calm",
+     "fade out",
+     "ending"
+    ],
+    "descartar": true
+   }
+  ]
+ },
+ {
+  "id": "bar",
+  "bpm": 100,
+  "tom": "F minor",
+  "estilo": [
+   "Brazilian samba rock and Brazilian soul",
+   "warm bar at night in a Brazilian city",
+   "video game level soundtrack",
+   "loopable",
+   "clear contrast between sections"
+  ],
+  "evitar": [
+   "fade out",
+   "ending",
+   "country",
+   "reggaeton"
+  ],
+  "secoes": [
+   {
+    "nome": "Intro",
+    "compassos": 2,
+    "estilo": [
+     "solo nylon guitar pickup"
+    ],
+    "descartar": true
+   },
+   {
+    "nome": "Calm",
+    "compassos": 26,
+    "momento": "calma",
+    "aderencia": "low",
+    "estilo": [
+     "soft bossa nova",
+     "solo nylon string guitar chords",
+     "gentle shaker",
+     "soft upright bass",
+     "quiet and intimate",
+     "sparse arrangement"
+    ],
+    "evitar": [
+     "drum kit",
+     "brass",
+     "trumpet",
+     "cuica",
+     "surdo",
+     "electric guitar",
+     "loud",
+     "energetic"
+    ]
+   },
+   {
+    "nome": "Build",
+    "compassos": 2,
+    "estilo": [
+     "percussion fill build up"
+    ],
+    "descartar": true
+   },
+   {
+    "nome": "Groove",
+    "compassos": 26,
+    "momento": "agitada",
+    "aderencia": "low",
+    "estilo": [
+     "full samba rock band",
+     "swinging electric guitar",
+     "drum kit with surdo",
+     "funky bass",
+     "cuica accents",
+     "medium energy dance groove"
+    ],
+    "evitar": [
+     "brass",
+     "bossa nova",
+     "quiet",
+     "breakdown"
+    ]
+   },
+   {
+    "nome": "Lift",
+    "compassos": 2,
+    "estilo": [
+     "batucada roll riser"
+    ],
+    "descartar": true
+   },
+   {
+    "nome": "Rush",
+    "compassos": 26,
+    "momento": "acelerada",
+    "aderencia": "low",
+    "estilo": [
+     "loud carnival batucada",
+     "double-time samba percussion with surdo repinique and tamborim",
+     "blasting trumpet and trombone riffs",
+     "fast funky slap bass",
+     "maximum energy",
+     "intense chase"
+    ],
+    "evitar": [
+     "bossa nova",
+     "calm",
+     "sparse",
+     "quiet",
+     "breakdown"
+    ]
+   },
+   {
+    "nome": "Rush continues",
+    "compassos": 2,
+    "estilo": [
+     "same loud carnival groove continues"
+    ],
+    "evitar": [
+     "calm",
+     "fade out",
+     "ending"
+    ],
+    "descartar": true
+   }
+  ],
+  "versao": 2,
+  "nota": "plano v2 (mais contraste) ainda não gerado — o jogo usa a geração 1"
+ },
+ {
+  "id": "club",
+  "bpm": 140,
+  "tom": "A minor",
+  "estilo": [
+   "dark street trap",
+   "neon night club",
+   "final boss level of a video game",
+   "video game level soundtrack",
+   "loopable",
+   "clear contrast between sections"
+  ],
+  "evitar": [
+   "fade out",
+   "ending",
+   "happy",
+   "acoustic"
+  ],
+  "secoes": [
+   {
+    "nome": "Intro",
+    "compassos": 2,
+    "estilo": [
+     "dark synth pad alone"
+    ],
+    "descartar": true
+   },
+   {
+    "nome": "Calm",
+    "compassos": 26,
+    "momento": "calma",
+    "aderencia": "low",
+    "estilo": [
+     "dark ambient",
+     "ominous synth pad",
+     "slow heartbeat sub pulse",
+     "quiet and tense",
+     "no drums"
+    ],
+    "evitar": [
+     "drums",
+     "kick",
+     "snare",
+     "hi-hats",
+     "808 bass",
+     "loud",
+     "energetic"
+    ]
+   },
+   {
+    "nome": "Build",
+    "compassos": 2,
+    "estilo": [
+     "snare roll build up"
+    ],
+    "descartar": true
+   },
+   {
+    "nome": "Groove",
+    "compassos": 26,
+    "momento": "agitada",
+    "aderencia": "low",
+    "estilo": [
+     "hard trap beat",
+     "booming 808 bass slides",
+     "crisp claps",
+     "rolling triplet hi-hats",
+     "menacing bell melody",
+     "medium energy"
+    ],
+    "evitar": [
+     "ambient",
+     "no drums",
+     "breakdown"
+    ]
+   },
+   {
+    "nome": "Lift",
+    "compassos": 2,
+    "estilo": [
+     "riser and drum roll"
+    ],
+    "descartar": true
+   },
+   {
+    "nome": "Rush",
+    "compassos": 26,
+    "momento": "acelerada",
+    "aderencia": "low",
+    "estilo": [
+     "aggressive phonk",
+     "distorted cowbell melody",
+     "relentless rapid sixteenth hi-hats",
+     "heavily distorted 808",
+     "screaming synth lead",
+     "boss battle maximum energy",
+     "loud"
+    ],
+    "evitar": [
+     "calm",
+     "ambient",
+     "sparse",
+     "quiet",
+     "breakdown"
+    ]
+   },
+   {
+    "nome": "Rush continues",
+    "compassos": 2,
+    "estilo": [
+     "same aggressive phonk continues"
+    ],
+    "evitar": [
+     "calm",
+     "fade out",
+     "ending"
+    ],
+    "descartar": true
+   }
+  ],
+  "versao": 2,
+  "nota": "plano v2 (mais contraste) ainda não gerado — o jogo usa a geração 1"
+ }
+]

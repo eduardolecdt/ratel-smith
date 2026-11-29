@@ -1,0 +1,207 @@
+// Estilos do Quill Editor para visualização
+.ql-editor
+  box-sizing: border-box
+  line-height: 1.5
+  width: 100%
+  outline: none
+  padding: 15px
+  white-space: pre-wrap
+  word-wrap: break-word
+  font-family: var(--regular)
+  color: var(--cor-preto)
+
+  p, ol, ul, blockquote, h1, h2, h3
+    margin: 0
+    padding: 0
+
+  ol, ul
+    display: flex
+    flex-direction: column
+    padding-left: 25px
+    margin: 8px 0
+
+  li
+    list-style-type: none
+    position: relative
+    margin: 10px 0 0 0
+    position: relative
+    padding: 0 0 0 25px
+
+    &:first-child
+      margin: 8px 0 0 0
+
+    &:last-child
+      margin: 8px 0 15px 0
+
+    .ql-ui
+      display: flex
+      align-items: center
+      justify-content: center
+      margin: 0 8px 0 0
+      width: 20px
+      position: absolute
+      left: 0
+      top: 0
+
+      &:before
+        display: flex
+        align-items: center
+        justify-content: center
+        margin: 0
+        text-align: center
+        white-space: nowrap
+
+    &[data-list='bullet']
+      > .ql-ui
+        align-items: center
+
+        &:before
+          content: ''
+          width: 6px
+          height: 6px
+          background-color: var(--cor-cinza)
+          border-radius: 50%
+          margin: 7px 0 0 0
+          flex-shrink: 0
+
+    &[data-list='ordered']
+      counter-increment: list-0
+
+      > .ql-ui:before
+        content: counter(list-0, decimal)
+        display: flex
+        align-items: center
+        justify-content: center
+        width: 18px
+        height: 18px
+        background-color: var(--cor-cinza-claro)
+        color: var(--cor-preto)
+        font-size: var(--f1)
+        border-radius: 4px
+        margin: 2px 0 0 0
+        flex-shrink: 0
+
+    &[data-list='checked']
+      color: var(--cor-cinza)
+      text-decoration: line-through
+
+      > .ql-ui
+        &:before
+          content: ''
+          width: 18px
+          height: 18px
+          background-color: var(--cor-verde)
+          border-radius: 50%
+          color: var(--cor-branco)
+          font-size: var(--f1)
+          line-height: 18px
+          margin: 2px 0 0 0
+
+    &[data-list='unchecked']
+      color: var(--cor-preto)
+
+      > .ql-ui:before
+        content: ''
+        width: 18px
+        height: 18px
+        background-color: var(--cor-branco)
+        border: 1px solid var(--cor-cinza-claro)
+        border-radius: 50%
+        box-sizing: border-box
+        margin: 2px 0 0 0
+
+  h1
+    font-size: 2em
+    font-family: var(--regular)
+    margin: 10px 0
+
+  h2
+    font-size: 1.5em
+    font-family: var(--regular)
+    margin: 10px 0
+
+  h3
+    font-size: 1.17em
+    font-family: var(--regular)
+    margin: 10px 0
+
+  a
+    text-decoration: underline
+    color: var(--cor-azul)
+
+  blockquote
+    border-left: 4px solid var(--cor-cinza-claro)
+    margin: 10px 0
+    padding-left: 16px
+    color: var(--cor-cinza)
+
+  pre, code
+    background-color: var(--cor-preto)
+    color: var(--cor-branco)
+    border-radius: 8px
+    margin: 10px 0
+    padding: 15px
+    font-family: 'Monaco', 'Courier New', monospace
+    font-size: var(--f2)
+    overflow-x: auto
+    white-space: pre
+
+  strong, b
+    font-family: var(--regular)
+
+  em, i
+    font-style: italic
+
+  u
+    text-decoration: underline
+
+  s, strike
+    text-decoration: line-through
+
+  .ql-align-center
+    text-align: center
+
+  .ql-align-right
+    text-align: right
+
+  .ql-bg-black
+    background-color: var(--cor-preto)
+
+  .ql-bg-red
+    background-color: var(--cor-vermelho)
+
+  .ql-bg-orange
+    background-color: var(--cor-laranja)
+
+  .ql-bg-yellow
+    background-color: var(--cor-amarelo)
+
+  .ql-bg-green
+    background-color: var(--cor-verde)
+
+  .ql-bg-blue
+    background-color: var(--cor-azul)
+
+  .ql-bg-purple
+    background-color: var(--cor-roxo)
+
+  .ql-color-white
+    color: var(--cor-branco)
+
+  .ql-color-red
+    color: var(--cor-vermelho)
+
+  .ql-color-orange
+    color: var(--cor-laranja)
+
+  .ql-color-yellow
+    color: var(--cor-amarelo)
+
+  .ql-color-green
+    color: var(--cor-verde)
+
+  .ql-color-blue
+    color: var(--cor-azul)
+
+  .ql-color-purple
+    color: var(--cor-roxo)
