@@ -23,5 +23,5 @@ SOFTWARE.
 This license covers everything in this project: the source code and the
 Ratel Smith character, name, logo, 3D models, textures, music, voice and sound
 effects (including the files served from the CDN listed in game/assets-cdn.json).
-The only exception is the Söhne typeface, which belongs to a third party and is
-not part of this project.
+The fonts in public/fonts (Inter, Knewave, Permanent Marker) keep their own
+license, the SIL Open Font License 1.1, which is also free.

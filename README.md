@@ -194,8 +194,8 @@ Achou uma falha? Abra uma issue sem detalhes do ataque e eu entro em contato.
 
 ## Observações
 
-- A fonte de interface do jogo original (Söhne) é comercial e **não** está neste repositório. Sem ela o jogo usa
-  a fonte do sistema. As fontes de título (Knewave e Permanent Marker) são livres (SIL OFL).
+- Todas as fontes são livres (SIL Open Font License): Inter na interface, Knewave e Permanent Marker nos
+  títulos. Elas estão em `public/fonts/`.
 - Os modelos (`.glb`), trilhas e sons não estão no git: são carregados da CDN, e os endereços de todos estão em
   `game/assets-cdn.json`.
 
@@ -203,7 +203,7 @@ Achou uma falha? Abra uma issue sem detalhes do ataque e eu entro em contato.
 
 Tudo livre sob a [licença MIT](LICENSE): o código **e** o personagem Ratel Smith, o nome, a logo, os modelos
 3D, as trilhas, a voz e os sons. Pode estudar, modificar, publicar o seu jogo e até vender; só mantenha o aviso
-de copyright. A única exceção é a fonte Söhne, que é de terceiros e não faz parte do projeto.
+de copyright. As fontes seguem a licença delas (SIL OFL), que também é livre.
 
 ---
 
