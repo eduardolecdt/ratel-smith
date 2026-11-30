@@ -180,12 +180,15 @@ Elenco: Ratel Smith, Sargento Tonhão, Jacaré Bocão, Casco Duro, Lobão, Rino,
 
 - Senha com PBKDF2-SHA256 e comparação em tempo constante; hash fictício quando a conta não existe, para o tempo
   de resposta não revelar quem tem conta.
-- Sessão em cookie `__Host-`, `httpOnly`, `Secure` e `SameSite=Lax`, assinada com HMAC. Trocar a senha derruba
-  as outras sessões.
+- Sessão em cookie `__Host-`, `httpOnly`, `Secure` e `SameSite=Lax`, assinada com HMAC e conferida no banco a
+  cada requisição. Trocar a senha derruba as outras sessões; "sair" encerra a sessão no servidor, então uma
+  cópia do cookie para de valer.
+- O link de "esqueci a senha" vale uma hora e só uma vez, mesmo com dois pedidos chegando ao mesmo tempo.
 - Validação estrita de cada corpo (campo extra é recusado), proteção CSRF pelo header `Origin` e cabeçalhos
   `X-Frame-Options`, `X-Content-Type-Options` e `Referrer-Policy`.
 - Limite de tentativas por IP e por conta no login, por IP no cadastro e por jogador nos salvamentos.
-- O servidor calcula o diamante e as moedas: rejogar a fase ou recomeçar o jogo não gera moeda nova.
+- O servidor calcula o diamante e as moedas: rejogar a fase ou recomeçar o jogo não gera moeda nova, e cada
+  fase tem um teto de moedas e caixas (`TETO_FASE` em `game/regras.js`).
 
 Achou uma falha? Abra uma issue sem detalhes do ataque e eu entro em contato.
 
@@ -193,13 +196,14 @@ Achou uma falha? Abra uma issue sem detalhes do ataque e eu entro em contato.
 
 - A fonte de interface do jogo original (Söhne) é comercial e **não** está neste repositório. Sem ela o jogo usa
   a fonte do sistema. As fontes de título (Knewave e Permanent Marker) são livres (SIL OFL).
-- Os arquivos originais dos modelos (`.glb`), trilhas e sons não estão no git; eles são carregados da CDN.
+- Os modelos (`.glb`), trilhas e sons não estão no git: são carregados da CDN, e os endereços de todos estão em
+  `game/assets-cdn.json`.
 
 ## Licença
 
-O **código** é livre sob a [licença MIT](LICENSE). O **personagem Ratel Smith**, o nome, a logo, os modelos 3D,
-as trilhas, a voz e os sons são do Edu Sites e não estão cobertos pela licença: use para estudar, mas não
-publique um jogo com eles.
+Tudo livre sob a [licença MIT](LICENSE): o código **e** o personagem Ratel Smith, o nome, a logo, os modelos
+3D, as trilhas, a voz e os sons. Pode estudar, modificar, publicar o seu jogo e até vender; só mantenha o aviso
+de copyright. A única exceção é a fonte Söhne, que é de terceiros e não faz parte do projeto.
 
 ---
 

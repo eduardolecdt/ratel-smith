@@ -3,7 +3,7 @@
 // Moedas: o saldo só cresce quando o recorde de moedas da fase melhora (rejogar a mesma fase não "farma").
 // `pagas` guarda quantas moedas de cada fase já entraram na carteira e sobrevive ao "recomeçar",
 // então zerar o progresso e repetir a fase também não gera moeda nova.
-import { TOTAL_FASES, faseLiberada } from '../../game/regras.js'
+import { TOTAL_FASES, TETO_FASE, faseLiberada } from '../../game/regras.js'
 
 const TEMPO_MINIMO = 5 // segundos: nenhuma fase é concluída mais rápido que isso
 
@@ -26,7 +26,10 @@ export function numeroDaFase(valor) {
   return numero
 }
 
-function conferirResultado(r) {
+// Os totais vêm do navegador, mas nunca passam do teto da fase (game/regras.js)
+function conferirResultado(r, numero) {
+  const teto = TETO_FASE[numero]
+  if (r.totalMoedas > teto.moedas || r.totalCaixas > teto.caixas) throw falha(422, 'Resultado fora do limite da fase.')
   if (r.moedas > r.totalMoedas) throw falha(422, 'moedas não pode passar de totalMoedas.')
   if (r.caixas > r.totalCaixas) throw falha(422, 'caixas não pode passar de totalCaixas.')
   if (r.tempo < TEMPO_MINIMO) throw falha(422, 'tempo inválido.')
@@ -37,7 +40,7 @@ export async function registrarFase(event, jogador) {
   const numero = numeroDaFase(getRouterParam(event, 'numero'))
   const corpo = await lerCorpo(event, 2_000)
   validarCorpo(corpo, REGRAS_RESULTADO_FASE)
-  conferirResultado(corpo)
+  conferirResultado(corpo, numero)
 
   const registro = await registroDoJogador(jogador)
   const progresso = lerJson(registro.progresso, progressoVazio(), progressoValido)

@@ -3,6 +3,7 @@
 const COLECAO = 'jogadores'
 const UMA_HORA = 60 * 60 * 1000
 const MENSAGEM_LOGIN = 'Usuário ou senha incorretos.'
+const LINK_INVALIDO = 'Esse link expirou ou já foi usado. Peça um novo.'
 const RESPOSTA_RECUPERACAO = { mensagem: 'Se o e-mail tiver conta, chega um link pra criar uma senha nova.' }
 
 export const normalizarUsuario = (valor) => String(valor || '').trim().toLowerCase()
@@ -17,8 +18,9 @@ async function buscarPor(campo, valor) {
   return itens[0] || null
 }
 
+// exigirJogador já leu o registro nesta requisição: reaproveita em vez de ler o banco de novo
 export async function registroDoJogador(jogador) {
-  const registro = await unicDb.registro(COLECAO, jogador.id)
+  const registro = jogador.registro ?? (await unicDb.registro(COLECAO, jogador.id))
   if (!registro) throw falha(401, 'Sua sessão expirou. Entre de novo.')
   return registro
 }
@@ -104,9 +106,9 @@ async function gravarSenhaNova(registro, senha) {
     senhaHash: await hashDaSenha(senha),
     tokenRecuperacaoHash: null,
     dataExpiracaoToken: null,
-    versaoSessao
+    versaoSessao,
+    sessoesEncerradas: null // a versão nova já derruba todas as sessões antigas
   })
-  esquecerJogador(registro._id)
   return versaoSessao
 }
 
@@ -117,7 +119,15 @@ export async function redefinirSenha(event) {
 
   const registro = await buscarPor('tokenRecuperacaoHash', await hashDoToken(corpo.token))
   const validade = registro?.dataExpiracaoToken ? new Date(registro.dataExpiracaoToken).getTime() : 0
-  if (!registro || !validade || Date.now() > validade) throw falha(422, 'Esse link expirou ou já foi usado. Peça um novo.')
+  if (!registro || !validade || Date.now() > validade) throw falha(422, LINK_INVALIDO)
+
+  // O link vale uma vez só. Duas requisições com o mesmo link ao mesmo tempo: cada uma grava a sua marca
+  // no lugar do token, espera e relê; só segue quem ainda encontra a própria marca (a última gravação vence).
+  const marca = `uso:${gerarToken()}`
+  await unicDb.alterar(COLECAO, registro._id, { tokenRecuperacaoHash: marca })
+  await new Promise((pronto) => setTimeout(pronto, 400))
+  const conferido = await unicDb.registro(COLECAO, registro._id)
+  if (conferido?.tokenRecuperacaoHash !== marca) throw falha(422, LINK_INVALIDO)
 
   // Trocar a senha derruba as sessões antigas e já deixa a pessoa logada neste aparelho
   await gravarSessao(event, registro._id, await gravarSenhaNova(registro, corpo.senha))

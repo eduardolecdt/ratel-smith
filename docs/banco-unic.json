@@ -18,7 +18,8 @@
         { "nome": "progresso", "rotulo": "Progresso (JSON)", "tipo": "area" },
         { "nome": "ajustes", "rotulo": "Ajustes (JSON)", "tipo": "area" },
         { "nome": "ativo", "rotulo": "Ativo", "tipo": "booleano" },
-        { "nome": "dataUltimoAcesso", "rotulo": "Último acesso", "tipo": "data", "ordenavel": true }
+        { "nome": "dataUltimoAcesso", "rotulo": "Último acesso", "tipo": "data", "ordenavel": true },
+        { "nome": "sessoesEncerradas", "rotulo": "Sessões encerradas (JSON)", "tipo": "area" }
       ]
     },
     {

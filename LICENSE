@@ -20,5 +20,8 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-Note: the MIT license covers the source code only. The Ratel Smith character,
-name, logo, 3D models, music, voice and sound effects are not covered by it.
+This license covers everything in this project: the source code and the
+Ratel Smith character, name, logo, 3D models, textures, music, voice and sound
+effects (including the files served from the CDN listed in game/assets-cdn.json).
+The only exception is the Söhne typeface, which belongs to a third party and is
+not part of this project.
